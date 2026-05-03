@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:13">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1390220861">АКПП GA8X51CZ для BMW</category>
+    </categories>
+    <offers>
+      <offer id="239638574365276624321617545435279167910" available="true" type="vendor.model">
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <price>199999.00</price>
+        <oldprice>219998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_584.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_585.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_586.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_587.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8X51CZ 3 2019 G20 B47D20B</model>
+        <description>Контрактная АКПП GA8X51CZ для BMW 3 G20 с оригинальным пробегом 35 510 км. В наличии в Москве. Предоставляется аукционный лист. Гарантия качества.</description>
+        <sales_notes>Пробег 35 510 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">G20</param>
+        <param name="Двигатель">B47D20B</param>
+        <param name="Год">2019</param>
+        <param name="Номер по производителю">24005A97011</param>
+        <param name="Кросс-номера">24005A04A14</param>
+        <param name="Пробег">35 510 км</param>
+      </offer>
+      <offer id="228602476095518981302062863466548141861" available="true" type="vendor.model">
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <price>199999.00</price>
+        <oldprice>219998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_584.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_585.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_586.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_587.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8X51CZ 3 2019 G20 B47D20B</model>
+        <description>Оригинальная АКПП GA8X51CZ от BMW 3 G20. Пробег 35 510 км. Двигатель B47D20B. Номер 24005A97011. Доставка по РФ.</description>
+        <sales_notes>Пробег 35 510 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">G20</param>
+        <param name="Двигатель">B47D20B</param>
+        <param name="Год">2019</param>
+        <param name="Номер по производителю">24005A97011</param>
+        <param name="Кросс-номера">24005A04A14</param>
+        <param name="Пробег">35 510 км</param>
+      </offer>
+      <offer id="249405524657421325750868442077947786195" available="true" type="vendor.model">
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <price>199999.00</price>
+        <oldprice>219998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_584.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_585.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_586.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_587.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8X51CZ 3 2019 G20 B47D20B</model>
+        <description>Контрактная АКПП GA8X51CZ для BMW 3 G20. Пробег 35 510 км. Есть аукционный лист. Подходит на B47D20B. Гарантия.</description>
+        <sales_notes>Пробег 35 510 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">G20</param>
+        <param name="Двигатель">B47D20B</param>
+        <param name="Год">2019</param>
+        <param name="Номер по производителю">24005A97011</param>
+        <param name="Кросс-номера">24005A04A14</param>
+        <param name="Пробег">35 510 км</param>
+      </offer>
+      <offer id="104506369278482848688452157768303643529" available="true" type="vendor.model">
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <price>199999.00</price>
+        <oldprice>219998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1390220861</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_584.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_585.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_586.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_587.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>GA8X51CZ 3 2019 G20 B47D20B</model>
+        <description>АКПП GA8X51CZ с BMW 3 G20 2019. Пробег 35 510 км. Номер 24005A97011. В наличии в Москве. Доставка.</description>
+        <sales_notes>Пробег 35 510 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">G20</param>
+        <param name="Двигатель">B47D20B</param>
+        <param name="Год">2019</param>
+        <param name="Номер по производителю">24005A97011</param>
+        <param name="Кросс-номера">24005A04A14</param>
+        <param name="Пробег">35 510 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="1390220861">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-ga8x51cz/</url>
+        <name>АКПП GA8X51CZ для BMW</name>
+        <description>Автоматические коробки передач GA8X51CZ для всех моделей BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+      </collection>
+      <collection id="col_239638574365276624321617545435279167910">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B c доставкой</name>
+        <description>Контрактная АКПП GA8X51CZ для BMW 3 G20 с оригинальным пробегом 35 510 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+      </collection>
+      <collection id="col_228602476095518981302062863466548141861">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B с гарантией</name>
+        <description>Оригинальная АКПП GA8X51CZ от BMW 3 G20. Пробег 35 510 км. Двигатель B47D20B.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+      </collection>
+      <collection id="col_249405524657421325750868442077947786195">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B заказать</name>
+        <description>Контрактная АКПП GA8X51CZ для BMW 3 G20. Пробег 35 510 км. Подходит на B47D20B.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+      </collection>
+      <collection id="col_104506369278482848688452157768303643529">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da119/</url>
+        <name>АКПП GA8X51CZ BMW 3 2019 G20 B47D20B купить</name>
+        <description>АКПП GA8X51CZ с BMW 3 G20 2019. Пробег 35 510 км. Номер 24005A97011.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_583.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
